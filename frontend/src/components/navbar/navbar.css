@@ -1,0 +1,87 @@
+
+
+/* Navbar container */
+.navbar {
+  height: 70px;
+  width: 100%;
+  background-color: #1e293b; /* dark blue */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+/* Nav items */
+.nav_items {
+  display: flex;
+  gap: 25px;
+   align-items: center;  
+    
+}
+
+/* Links */
+.nav_items a {
+  text-decoration: none;
+  color: #e5e7eb; /* light gray */
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.nav_items a:hover {
+  color: #38bdf8; /* sky blue */
+}
+
+/* Underline animation */
+.nav_items a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -6px;
+  background-color: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.nav_items a:hover::after {
+  width: 100%;
+}
+
+.logout-btn {
+  background-color: #e63946;   /* red tone */
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  align-items: center;
+  margin-top: 20px;
+  
+}
+
+/* hover effect */
+.logout-btn:hover {
+  background-color: #d62828;
+  transform: scale(1.05);
+}
+
+/* click effect */
+.logout-btn:active {
+  transform: scale(0.95);
+}

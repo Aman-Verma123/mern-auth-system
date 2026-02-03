@@ -1,0 +1,74 @@
+.about-container {
+  min-height: 100vh;
+  background-color: #37423c;
+  padding: 40px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.about-hero {
+  text-align: center;
+  background: linear-gradient(135deg, #323242, #454d4a);
+  color: white;
+  padding: 50px 20px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.about-hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: auto;
+  opacity: 0.95;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-section {
+  background: rgb(93, 109, 108);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.about-section h2 {
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.about-section p {
+  color: #252b33;
+  line-height: 1.6;
+}
+
+.about-section ul {
+  padding-left: 20px;
+}
+
+.about-section ul li {
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tech-list span {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}

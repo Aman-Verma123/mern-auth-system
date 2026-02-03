@@ -1,0 +1,71 @@
+body {
+  background-color: #0f172a;
+}
+
+.edit-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-card {
+  background: #020617;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.15);
+  color: #e5e7eb;
+}
+
+.edit-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+.edit-card label {
+  font-size: 14px;
+  margin-top: 10px;
+  display: block;
+  color: #cbd5f5;
+}
+
+.edit-card input,
+.edit-card select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background: #020617;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  color: #f1f5f9;
+}
+
+.edit-card input:focus,
+.edit-card select:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.edit-card button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background: linear-gradient(90deg, #0ea5e9, #22d3ee);
+  border: none;
+  border-radius: 6px;
+  color: #020617;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-card button:hover {
+  opacity: 0.9;
+}
+
+.loading {
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+}

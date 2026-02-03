@@ -1,0 +1,29 @@
+h1{
+  color: turquoise;
+}
+p{
+  font-size: 18px;
+  line-height: 1.6;
+  color: white;
+}
+button{
+  background-color: turquoise;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover{
+  background-color: darkturquoise;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
